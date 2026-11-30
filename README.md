@@ -48,3 +48,4 @@
 
 ---
 ※本ツールの設計・コード実装には AI（Google Gemini）を活用しています。
+※本ツールは個人のファンメイド作品であり、Mojang Studios および Microsoft とは一切関係のない非公式ツールです（NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.）。
